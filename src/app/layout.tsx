@@ -1,19 +1,18 @@
-// src/app/layout.tsx
-import "@/app/globals.css";
+import "./globals.css";
 import { ReactNode } from "react";
 
 export const metadata = {
-  title: "Painel Cego da Logística",
-  description: "Dashboard inteligente para supervisão em tempo real da expedição.",
+  title: "Painel Cego - Logística",
+  description: "Dashboard de logística com visual dark moderno",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="pt-BR" className="scroll-smooth">
-      <body className="bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-500">
-        <main className="min-h-screen flex flex-col">
+    <html lang="pt-BR" suppressHydrationWarning>
+      <body className="min-h-screen bg-gradient-to-br from-gray-900 via-gray-950 to-black text-gray-100 font-sans">
+        <div className="max-w-7xl mx-auto px-6 py-8">
           {children}
-        </main>
+        </div>
       </body>
     </html>
   );
